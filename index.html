@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Andrew Thomas portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a senior software, cloud and AI engineer, with an AI engineering section covering agents, LLMs and RAG. Visitors try eight working project demos (invoice agent, document assistant, live dashboard, trading signals, multi-company SaaS, expense approvals, marketplace, CRM pipeline) and read work history, skills and education. Near-black modern page with a bright blue animated pipeline panel and rounded project cards. Also called a resume site or developer portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Andrew Thomas, senior software engineer in Buffalo, NY. AI agents, LLMs, RAG, Python, Java and AWS.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#08090c;--card:#12151c;--well:#0e1117;--line:#262c38;--ink:#f3f5f9;--mute:#a4adbd;--blue:#4f86ff;--red:#e8694a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}a{color:inherit}
+h1,h2{font-weight:600;letter-spacing:-.04em;line-height:1.02;text-wrap:balance}h2{font-size:clamp(34px,5vw,56px)}
+h3{font-size:23px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+main>section{max-width:1320px;margin:auto;padding:clamp(56px,8vw,112px) max(3vw,16px) 0}
+button,.btn{font:inherit;font-weight:550;min-height:44px;padding:9px 18px;border-radius:99px;border:1px solid #3a4252;background:#1b202a;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s}
+button:hover,.btn:hover{background:#262d3a;border-color:#566075}button:disabled{opacity:.5;cursor:default}
+.pri{background:var(--ink);color:#0a0c10;border-color:var(--ink)}.pri:hover{background:#cfdcff;border-color:#cfdcff}
+:focus-visible{outline:3px solid #9dbcff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:12px;z-index:9;padding-inline:16px}
+header>div{max-width:760px;margin:12px auto 0;display:flex;align-items:center;gap:22px;padding:5px 7px 5px 22px;border:1px solid #2b3240;border-radius:99px;background:#12151cee}
+header a{text-decoration:none}header b{font-weight:600;margin-right:auto;white-space:nowrap}header nav{display:flex;gap:22px}header nav a{color:var(--mute);padding-block:10px}header nav a:hover{color:var(--ink)}
+@media(max-width:620px){header>div{padding:5px 18px;gap:12px}header .btn,header nav a:nth-child(4){display:none}header nav{gap:13px;font-size:14px}header b{font-size:15px}}@media(max-width:430px){header nav a:nth-child(3){display:none}}
+main>#top{padding-top:clamp(44px,6vw,84px)}
+h1{font-size:clamp(39px,7vw,88px);max-width:13.5ch}
+.lead{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:end;justify-content:space-between}
+@media(min-width:900px){.lead{display:grid;grid-template-columns:minmax(0,1fr) 370px}h1{font-size:clamp(39px,6.3vw,82px)}}.lead>div{flex:0 1 380px}.lead p{color:var(--mute);font-size:17px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.stage{margin-top:clamp(28px,4vw,52px);border-radius:28px;overflow:hidden;background:radial-gradient(90% 130% at 85% 0,#8fc2ff,transparent 60%),radial-gradient(80% 120% at 0 100%,#0a1f9c,transparent 65%),#2459f5;color:#fff}
+.stage svg{display:block;width:100%;height:clamp(230px,33vw,400px)}
+.tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 0 24px;text-align:center;font-size:14px;line-height:1.3}
+.tags b{display:block;font-size:15px;font-weight:600}.tags div{padding-inline:4px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.nums div{background:var(--card);border-radius:24px;padding:22px 24px}.nums dt{font-size:clamp(34px,4.4vw,56px);font-weight:600;letter-spacing:-.045em;line-height:1}.nums dd{color:var(--mute);font-size:15px;line-height:1.4;margin-top:10px}
+@media(max-width:820px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{padding:18px}}
+</style>
+<header><div><b><a href="#top">Andrew Thomas</a></b><nav aria-label="Sections"><a href="#ai">AI</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav><a class="btn pri" href="mailto:drewtomz@outlook.com">Email me</a></div></header>
+<main>
+<section id="top">
+<div class="lead"><h1>AI agents and cloud systems, built to stay up</h1>
+<div><p>I’m a senior software engineer in Buffalo, NY, with 7+ years across Python, Java, AWS and full stack work. I build message processing at Sciemo, and I’ve built AI agents too.</p><div class="acts"><a class="btn pri" href="#projects">Try the projects</a><a class="btn" href="#experience">See my experience</a></div></div></div>
+<div class="stage"><svg id="flow" role="img" aria-label="Events from many services flow into Kafka, through AWS Lambda, and out to APIs and databases, with failed messages looping back for a retry"></svg>
+<div class="tags"><div><b>Services</b>send events</div><div><b>Kafka</b>holds them in order</div><div><b>AWS Lambda</b>transforms, retries</div><div><b>APIs, NoSQL</b>serve the result</div></div></div>
+<dl class="nums"><div><dt>2.4M</dt><dd>events a day through Python and Lambda workflows at Sciemo</dd></div><div><dt>62%</dt><dd>less deployment setup time after automating Terraform</dd></div><div><dt>44%</dt><dd>lower median query latency on Atlassian services</dd></div><div><dt>4x</dt><dd>releases a week at Sciemo, up from one</dd></div></dl>
+</section>
+
+<style>
+.aip{margin-top:clamp(28px,4vw,48px);border-radius:28px;background:radial-gradient(70% 120% at 100% 0,#2459f5,transparent 65%),#0c1a4a;padding:clamp(6px,1.4vw,18px) clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:40px}
+.aip div{padding:24px 0;border-top:1px solid #ffffff2e}.aip div:nth-child(-n+4){border-top:0}.aip h3{font-size:21px}.aip p{color:#d5dffb;font-size:15.5px;line-height:1.45;margin-top:8px}
+@media(max-width:1000px){.aip{grid-template-columns:repeat(2,minmax(0,1fr))}.aip div:nth-child(n+3){border-top:1px solid #ffffff2e}}
+@media(max-width:520px){.aip{grid-template-columns:minmax(0,1fr)}.aip div{padding:18px 0}.aip div:nth-child(n+2){border-top:1px solid #ffffff2e}}
+.tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tech li{background:#1a2f6e;color:#dbe6ff;border-radius:99px;padding:3px 12px;font-size:14px}
+</style>
+<section id="ai"><h2>AI engineering</h2>
+<p class="sub">The AI technologies I work with, and the job each one does in my project designs.</p>
+<div class="aip">
+<div><h3>AI agents</h3><p>Handle routine work on their own. My invoice agent shows one that knows when to stop and ask.</p></div>
+<div><h3>LLMs</h3><p>Turn messy invoices and documents into structured data that code can check.</p></div>
+<div><h3>RAG</h3><p>Answers come from company documents, with the source passage shown beside them.</p></div>
+<div><h3>Vector search</h3><p>Embeddings find passages with the same meaning, even when the words differ.</p></div>
+<div><h3>Tool calling</h3><p>Agents act through a few narrow tools, each with only the access it needs.</p></div>
+<div><h3>Prompt engineering</h3><p>Short, versioned prompts that return a fixed format.</p></div>
+<div><h3>Guardrails</h3><p>Written rules and human approval come before anything is paid or sent.</p></div>
+<div><h3>AI evaluation</h3><p>Real questions run as tests, so a change that makes answers worse is caught before release.</p></div>
+</div></section>
+
+<style>
+.sub{color:var(--mute);font-size:17px;max-width:60ch;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}
+.card{grid-column:span 6;background:var(--card);border:1px solid #1d222c;border-radius:28px;padding:clamp(18px,2.2vw,30px);display:flex;flex-direction:column;transition:border-color .25s}
+.card:hover{border-color:#3d4a68}.w7{grid-column:span 7}.w5{grid-column:span 5}
+@media(max-width:1000px){.card{grid-column:1/-1}}
+.card h3+p{color:var(--mute);margin-top:8px;max-width:58ch}
+.demo{background:var(--well);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,1.6vw,20px);margin:20px 0;flex:1;display:flex;flex-direction:column}.demo>*{flex:none}.demo>.kan{flex:1 0 auto}
+.build{font-size:15px;color:var(--mute)}.build b{color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.bar label{flex:1 1 150px;font-size:15px;font-weight:550}input[type=range]{width:100%;height:30px;accent-color:var(--blue);display:block;margin:0}
+.demo button{min-height:44px;font-size:15px;padding:6px 15px}
+.demo>svg{display:block;width:100%;height:220px;flex:1 0 220px;touch-action:pan-y}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.list b{font-weight:600;font-size:16px}.list li>span{font-variant-numeric:tabular-nums;text-align:right}.list p{grid-column:1/-1;color:var(--mute)}.list p b{font-size:15px;color:var(--ink)}
+.two{grid-column:1/-1;display:flex;gap:8px;margin-top:5px}
+.msg{font-weight:600;margin-top:12px}.note{font-size:14.5px;color:var(--mute);min-height:23px;font-variant-numeric:tabular-nums}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}.kp b{display:block;font-size:24px;font-weight:600;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}.kp span{font-size:14px;color:var(--mute);line-height:1.3;display:block}
+@media(max-width:560px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-bottom:6px;color:var(--mute)}.key i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+#ask{display:flex;gap:8px}input[type=text],input[type=number],select{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 16px;border:1px solid #4a5468;border-radius:14px;background:#171b24;color:var(--ink)}
+.chips,.seg{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.demo .chips button{font-size:14.5px;font-weight:450;padding:6px 13px}
+#ans{font-size:20px;line-height:1.4;font-weight:550;letter-spacing:-.01em;margin:16px 0}#src li>b{display:flex;justify-content:space-between;grid-column:1/-1;font-size:15px}#src mark{background:#24407f;color:#fff;border-radius:4px;padding:0 3px}
+.seg button[aria-pressed=true]{background:var(--ink);color:#0a0c10;border-color:var(--ink)}.seg{margin:0 0 12px}
+.meter{height:10px;border-radius:9px;background:#252b38;overflow:hidden;grid-column:1/-1}.meter i{display:block;height:100%;background:var(--blue);border-radius:9px;transition:width .4s}
+#claim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end;margin-bottom:14px}#claim label{font-size:14.5px;font-weight:550}#claim .chk{display:flex;align-items:center;gap:9px;min-height:44px}#claim input[type=checkbox]{width:22px;height:22px;accent-color:var(--blue);flex:none}
+.buds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px;margin-bottom:14px}.buds span{color:var(--mute);display:block}.buds .meter{margin-top:6px}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:44px;padding:0;font-size:19px}.qty span{min-width:1.4em;text-align:center}
+.kan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}@media(max-width:680px){.kan{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kan>div{background:#151922;border-radius:14px;padding:10px;min-height:150px}.kan h4{font-size:14.5px;font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between;gap:6px}.kan h4 span{color:var(--mute);font-weight:450}
+.kan button{display:block;width:100%;text-align:left;border-radius:11px;padding:10px;margin-top:7px;font-size:14.5px;line-height:1.3;font-weight:550}.kan button span{display:block;color:var(--mute);font-weight:450;margin-top:3px}.kan button:disabled{opacity:1}
+</style>
+<section id="projects"><h2>Eight projects you can try</h2>
+<p class="sub">These are concept projects. Each demo runs in this page on made-up sample data, and the note under it says how I would build the full version.</p>
+<div class="grid">
+
+<article class="card w5"><h3>Autonomous AI agent</h3><p>Clears routine invoices on its own, and stops to ask a person when something looks wrong.</p><ul class="tech" aria-label="AI technologies"><li>AI agents</li><li>LLMs</li><li>Tool calling</li><li>Guardrails</li></ul>
+<div class="demo"><div class="bar"><label for="lim">Pay without asking up to <output id="limo"></output><input type="range" id="lim" min="0" max="5000" step="250" value="1500"></label><button id="run" type="button">Run again</button></div><ul id="inv" class="list"></ul><p id="sum" class="msg" aria-live="polite"></p></div>
+<p class="build"><b>Full version:</b> Python workers on AWS Lambda, Kafka for the job queue, an LLM to read invoices and call payment tools, PostgreSQL for the audit trail. This demo uses fixed rules.</p></article>
+
+<article class="card w7"><h3>RAG knowledge assistant</h3><p>Answers questions from company documents, shows the passage it used, and says so when there is no answer.</p><ul class="tech" aria-label="AI technologies"><li>RAG</li><li>LLMs</li><li>Embeddings</li><li>Vector search</li><li>AI evaluation</li></ul>
+<div class="demo"><form id="ask"><input type="text" id="q" aria-label="Ask the sample handbook" value="How many days can I work remotely?" autocomplete="off"><button class="pri">Ask</button></form><div class="chips" id="chips"></div><p id="ans" aria-live="polite"></p><ul id="src" class="list"></ul></div>
+<p class="build"><b>Full version:</b> Python ingestion on Lambda, embeddings and permissions in PostgreSQL, keyword plus vector search, an LLM to write the answer, a test set of real questions. This demo searches eight passages by keyword.</p></article>
+
+<article class="card w7"><h3>Real-time analytics dashboard</h3><p>Watches a live event stream and raises an alert when responses slow down.</p>
+<div class="demo"><div class="bar"><p id="state" class="msg" style="margin:0" role="status"></p><div class="two" style="margin:0"><button id="spike" class="pri" type="button">Slow it down</button><button id="pause" type="button">Pause</button></div></div><div class="kp" id="kp"></div><div class="key"><span><i style="background:var(--blue)"></i>95th percentile latency, ms</span><span><i style="background:#8b95a7"></i>Alert line, 400 ms</span></div><svg id="live" role="img" aria-label="Simulated latency over the last 60 seconds"></svg><p class="note" id="liver"></p></div>
+<p class="build"><b>Full version:</b> Kafka consumers rolling up each second into Redis, WebSocket updates to React, history in PostgreSQL, provisioned with Terraform. Traffic here is simulated.</p></article>
+
+<article class="card w5"><h3>Multi-tenant SaaS platform</h3><p>Many companies on one system, each with its own plan, users and permissions.</p>
+<div class="demo"><div class="seg" id="ten" role="group" aria-label="Company"></div><div class="seg" id="rol" role="group" aria-label="Your role"></div><p id="seat"></p><div class="meter" style="margin:8px 0 14px"><i id="seatm"></i></div><ul id="acl" class="list"></ul><div class="bar" style="margin:10px 0 0"><button id="invite" type="button">Invite a user</button></div><p class="note" id="tenm" aria-live="polite" style="margin-top:8px"></p></div>
+<p class="build"><b>Full version:</b> Spring Boot services, PostgreSQL row-level security so one company can never read another’s rows, role checks in the API, Angular admin screens.</p></article>
+
+<article class="card w7"><h3>AI trading intelligence platform</h3><p>Turns price history into buy and sell signals, then checks them against simply holding.</p>
+<div class="demo"><div class="bar"><label for="fast">Fast average: <output id="fasto"></output> days<input type="range" id="fast" min="3" max="25" value="10"></label><label for="slow">Slow average: <output id="slowo"></output> days<input type="range" id="slow" min="30" max="80" value="40"></label></div><div class="kp" id="tk"></div><div class="key"><span><i style="background:#8b95a7"></i>Price</span><span><i style="background:var(--blue)"></i>Fast average</span><span><i style="background:var(--red)"></i>Slow average</span><span>▲ buy ▼ sell</span></div><svg id="mkt" role="img" aria-label="Generated price with two moving averages and buy and sell signals"></svg><p class="note" id="mktr"></p></div>
+<p class="build"><b>Full version:</b> Kafka for market data, Python for signals and backtests, MongoDB for news and model scores. Prices here are generated, before fees, and not investment advice.</p></article>
+
+<article class="card w5"><h3>Financial expense management</h3><p>Sends each claim to the right approver and tracks what is left in the budget.</p>
+<div class="demo"><form id="claim"><label>Category<select id="cat"><option>Travel</option><option>Meals</option><option>Software</option></select></label><label>Amount, $<input type="number" id="amt" min="1" max="9999" step="1" value="240" inputmode="numeric" required></label><label class="chk"><input type="checkbox" id="rcpt" checked>Receipt attached</label><button class="pri">Submit claim</button></form><div class="buds" id="buds"></div><ul id="exp" class="list" aria-live="polite"></ul></div>
+<p class="build"><b>Full version:</b> Java and Spring Boot for the approval workflow, receipts read on upload by a Lambda function, PostgreSQL for the ledger, React for staff.</p></article>
+
+<article class="card w5"><h3>E-commerce marketplace</h3><p>One checkout across several sellers, with live stock, split payouts and order tracking.</p>
+<div class="demo"><ul id="shop" class="list"></ul><div class="bar" style="margin:12px 0 6px"><p id="tot" class="msg" style="margin:0"></p><button id="buy" class="pri" type="button">Place order</button></div><ul id="ship" class="list" aria-live="polite"></ul></div>
+<p class="build"><b>Full version:</b> Spring Boot services for catalog, orders and payouts, Kafka events between them, Redis stock holds during checkout, a hosted payment provider.</p></article>
+
+<article class="card w7"><h3>Enterprise CRM system</h3><p>Moves deals through the pipeline, forecasts revenue and schedules the next follow-up.</p>
+<div class="demo"><div class="bar"><div><p id="fore" class="msg" style="margin:0"></p><p class="note">Press a deal to move it to the next stage.</p></div><button id="crmr" type="button">Reset</button></div><div class="kan" id="kan"></div><p id="crmm" class="note" aria-live="polite" style="margin-top:12px"></p></div>
+<p class="build"><b>Full version:</b> Node.js and TypeScript APIs, PostgreSQL for accounts and deals, Kafka to trigger follow-ups, Redis for fast lists, React for the sales team.</p></article>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px 48px;padding:clamp(20px,2.6vw,36px);background:var(--card);border-radius:28px;margin-top:12px}
+h2+.job{margin-top:clamp(28px,4vw,48px)}.job div p{color:var(--mute);margin-top:4px}.job h3+p{color:#9dbcff!important;font-weight:550}
+.job .rel{margin-top:18px;background:#12235c;color:#d5dffb;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.45}.rel b{display:block;color:#fff;font-weight:600}
+.job ul{display:grid;gap:11px;color:#c3cad6}.job li b{color:#fff;font-weight:600}
+@media(max-width:800px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience"><h2>Experience</h2>
+<article class="job"><div><h3>Senior Software Engineer</h3><p>Sciemo</p><p>May 2026 to present</p><p class="rel"><b>Relevance to AI</b>Event pipelines, least-privilege access and monitoring are what AI agents need to run safely in production.</p></div><ul>
+<li>Architected Python and AWS Lambda workflows for the Message Transformation Engine, cutting end-to-end latency by <b>38%</b> at 2.4M events a day.</li>
+<li>Automated Terraform provisioning across 14 release lanes, with <b>62%</b> less deployment setup time.</li>
+<li>Connected Kafka consumers to REST APIs and NoSQL storage, lowering message retries by <b>41%</b> at peak load.</li>
+<li>Standardized CI/CD on Jenkins and GitHub Actions, moving from weekly releases to <b>4x a week</b> with rollback under 10 minutes.</li>
+<li>Hardened IAM with least-privilege controls, reducing privileged access exceptions by <b>55%</b> across production accounts.</li>
+<li>Added structured logging and alerting, cutting incident triage time by <b>47%</b>.</li></ul></article>
+<article class="job"><div><h3>Senior Software Engineer</h3><p>Atlassian</p><p>November 2023 to January 2026</p><p class="rel"><b>Relevance to AI</b>Fast data retrieval, Kafka events and high-throughput APIs are the base that RAG and LLM features run on.</p></div><ul>
+<li>Built Java 17+ Spring Boot microservices serving 1.8M requests a month, with <b>33%</b> better API throughput.</li>
+<li>Moved backend components to AWS with Terraform-managed releases, reducing provisioning drift by <b>71%</b> and environment creation to 20 minutes.</li>
+<li>Ran Kafka event processing and REST integrations across internal services, removing <b>29%</b> of manual handoffs.</li>
+<li>Tuned SQL and NoSQL access patterns, lowering median query latency by <b>44%</b>.</li>
+<li>Refactored Azure DevOps and GitHub Actions pipelines for 9 teams, with <b>36%</b> fewer failed builds.</li>
+<li>Led technical design reviews, aligning scope across engineering and product.</li></ul></article>
+<article class="job"><div><h3>Software Engineer</h3><p>Atlassian</p><p>April 2021 to November 2023</p><p class="rel"><b>Relevance to AI</b>Consistent data retrieval, logging and alerting carry over directly to running and evaluating AI services.</p></div><ul>
+<li>Developed React and Java internal tools for 600+ users, speeding up workflow completion by <b>27%</b>.</li>
+<li>Built REST APIs and Spring Boot endpoints that reduced support tickets by <b>31%</b>.</li>
+<li>Automated Jenkins deployments, going from biweekly to weekly releases with change failures below <b>4%</b>.</li>
+<li>Instrumented logging and alerting for distributed services, cutting mean time to detect by <b>42%</b>.</li>
+<li>Split legacy code into microservices-friendly modules, with <b>28%</b> fewer regression defects.</li></ul></article>
+<article class="job"><div><h3>Junior Software Engineer</h3><p>Atlassian</p><p>July 2019 to April 2021</p></div><ul>
+<li>Shipped Java and JavaScript features for customer-facing apps, improving page interaction time by <b>22%</b>.</li>
+<li>Automated unit and integration tests, shortening verification cycles by <b>35%</b>.</li>
+<li>Resolved <b>80+</b> issues a quarter through defect triage and production fixes.</li></ul></article>
+<article class="job"><div><h3>Full Stack Software Engineer</h3><p>Corrie Health</p><p>November 2017 to July 2019</p></div><ul>
+<li>Built React and backend features for healthcare workflows used by 5,000+ people, improving clinician task completion by <b>30%</b>.</li>
+<li>Integrated REST APIs with SQL services for patient data exchange, cutting manual entry time by <b>45%</b>.</li>
+<li>Tuned queries and components, lowering average load time by <b>40%</b> on mobile and desktop.</li></ul></article>
+<article class="job"><div><h3>Internships</h3><p>2016 to 2018</p></div><ul>
+<li>JPMorganChase, summer 2018. Java internal tools and data workflows, with <b>18%</b> faster reconciliation for a 3-person team.</li>
+<li>The Johns Hopkins University, summer 2017. Python utilities for research data, reducing manual cleanup time by <b>34%</b>.</li>
+<li>GeoSure, summer 2016. Prototype features for location-aware software, improving map data refresh speed by <b>15%</b>.</li></ul></article>
+</section>
+
+<style>
+#sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}#sk>div{background:var(--card);border-radius:24px;padding:22px 24px}#sk h3{font-size:17px;margin-bottom:12px}
+#sk ul{display:flex;flex-wrap:wrap;gap:6px}#sk li{background:#1d2330;border-radius:99px;padding:4px 12px;font-size:14.5px;color:#d3d9e4}
+@media(max-width:1000px){#sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#sk{grid-template-columns:minmax(0,1fr)}}
+#sk>div:first-child{grid-column:1/-1;background:#12235c}#sk>div:first-child h3{font-size:23px}#sk>div:first-child li{background:#2a4bb5;color:#fff;font-size:16px;padding:6px 16px}
+#sk .edu{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 32px;justify-content:space-between;align-items:baseline}#sk .edu h3{font-size:23px;margin:0}.edu p{color:var(--mute)}
+main>#contact{padding-bottom:16px}
+.end{border-radius:28px;background:radial-gradient(80% 140% at 100% 0,#8fc2ff,transparent 60%),#2459f5;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+.end p{font-size:18px;margin-top:14px;max-width:40ch}.end ul{background:#08090c;border-radius:20px;padding:6px 22px}.end li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:13px 0;border-top:1px solid var(--line)}.end li:first-child{border:0}.end li a{margin-right:auto;font-weight:600;font-size:18px;overflow-wrap:anywhere}
+@media(max-width:800px){.end{grid-template-columns:minmax(0,1fr)}}
+footer{text-align:center;color:var(--mute);font-size:15px;padding:16px}
+</style>
+<section id="skills"><h2>Skills and education</h2><div id="sk"></div></section>
+<section id="contact"><div class="end"><div><h2>Let’s talk</h2><p>Send me an email about AI, backend or cloud work.</p></div>
+<ul><li><a href="mailto:drewtomz@outlook.com">drewtomz@outlook.com</a><button id="copy" type="button">Copy email</button></li><li><a href="https://www.linkedin.com/in/andrew-thomas-6002b6426/">LinkedIn profile</a></li><li>Buffalo, NY</li></ul></div></section>
+</main>
+<footer>© 2026 Andrew Thomas</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const kpi=a=>a.map(([x,y])=>`<div><b>${x}</b><span>${y}</span></div>`).join('');
+const press=(box,fn)=>$(box).addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)fn(b)});
+
+/* skills */
+$('sk').innerHTML=[['AI engineering','AI agents,LLMs,RAG,Embeddings,Vector search,Tool calling,Prompt engineering,Guardrails and human approval,AI evaluation'],['Languages','Python,Java 17+,JavaScript,TypeScript,SQL'],['Backend and APIs','Spring Boot,Microservices,REST APIs,Kafka,Node.js,Message Transformation Engine (MTE)'],['Cloud','AWS,AWS Lambda,Terraform,Cloud-native apps'],['Delivery','Jenkins,GitHub Actions,Azure DevOps,Docker,Kubernetes,Release automation'],['Data','PostgreSQL,MongoDB,Redis'],['Frontend','React,Angular'],['Operations and security','Monitoring,Logging,IAM,Access controls,Incident response'],['Ways of working','Event-driven architecture,Distributed systems,Automated testing,Integration testing,Agile,Scrum']].map(([h,l])=>`<div><h3>${h}</h3><ul>${l.split(',').map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'<div class="edu"><h3>Bachelor’s degree, Computer Science</h3><p>The Johns Hopkins University, 2015 to 2019</p></div>';
+
+/* hero pipeline */
+function flow(){
+  const s=$('flow'),W=s.clientWidth,H=s.clientHeight,m=H/2,k=W/8,K=k*3,L=k*5,O=k*7,r=Math.min(46,W*.055);let g='',d='';
+  const line=(p,o,w)=>`<path d="${p}" fill="none" stroke="#fff" stroke-opacity="${o}" stroke-width="${w}"/>`;
+  const dot=(p,t,b,q,c='#fff')=>calm?'':`<circle r="${q}" fill="${c}"><animateMotion dur="${t}s" begin="-${b}s" repeatCount="indefinite" path="${p}"/></circle>`;
+  const part=[-1,0,1].map(i=>m+i*H*.17);
+  for(let i=0;i<13;i++){const y=H*(.05+.9*i/12),t=part[i%3],p=`M-10 ${y}C${k*1.3} ${y} ${k*1.6} ${t} ${K-r*1.4} ${t}`;g+=line(p,i%3==1?.5:.28,2);d+=dot(p,3.4+i%4*.6,i*.83,3.6)+dot(p,3.4+i%4*.6,i*.83+1.7,2.6)}
+  part.forEach((y,i)=>{const p=`M${K+r*1.4} ${y}C${K+k*.8} ${y} ${L-k*.8} ${m} ${L-r} ${m}`;g+=line(p,.55,3);d+=dot(p,1.8,i*.6,4.5)+dot(p,1.8,i*.6+.9,4.5)});
+  const back=`M${L} ${m+r*1.3}C${L} ${H*.98} ${K} ${H*.98} ${K} ${m+H*.25}`;g+=`<path d="${back}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;d+=dot(back,2.8,0,5,'#ffb8a3');
+  [-1,0,1].forEach((i,n)=>{const y=m+i*H*.29,p=`M${L+r} ${m}C${L+k*.9} ${m} ${O-k} ${y} ${O-r} ${y}`;g+=line(p,.55,3)+line(`M${O+r} ${y}H${W+10}`,.4,2);d+=dot(p,2,n*.7,4.5)+dot(p,2,n*.7+1,4.5)});
+  let b='';
+  part.forEach((y,i)=>{const h=H*.115,w=r*2.8/5;b+=`<rect x="${K-r*1.4-6}" y="${y-h/2-5}" width="${r*2.8+9}" height="${h+10}" rx="11" fill="#0a1f7a"/>`;for(let j=0;j<5;j++)b+=`<rect x="${K-r*1.4+j*w}" y="${y-h/2}" width="${w-3}" height="${h}" rx="5" fill="#fff" fill-opacity="${j<4-i%2?1:.3}"/>`});
+  b+=`<rect x="${L-r*1.25}" y="${m-r*1.25}" width="${r*2.5}" height="${r*2.5}" rx="${r*.7}" fill="#08090c"/><path d="M${L-r*.46} ${m-r*.58}h${r*.28}L${L+r*.52} ${m+r*.58}M${L-r*.02} ${m-r*.02}L${L-r*.5} ${m+r*.58}" fill="none" stroke="#fff" stroke-width="${r*.17}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  [-1,0,1].forEach(i=>{const y=m+i*H*.29,w=r,h=H*.095;b+=`<rect x="${O-w}" y="${y-h}" width="${w*2}" height="${h*2}" rx="${h*.45}" fill="#fff"/>`;for(const j of[-1,0,1])b+=`<rect x="${O-w*.64}" y="${y+j*h*.5-h*.11}" width="${w*(j?.95:.65)}" height="${h*.22}" rx="${h*.11}" fill="#2459f5" fill-opacity="${j==-1?1:.35}"/>`;b+=`<circle cx="${O+w*.62}" cy="${y-h*.5}" r="${h*.17}" fill="#2459f5"/>`});
+  s.innerHTML=g+d+b;
+}
+
+/* shared line chart */
+function plot(svg,o){
+  const W=svg.clientWidth,H=svg.clientHeight,l=40,r=8,t=14,b=26,n=o.series[0].v.length;
+  const x=i=>l+(W-l-r)*i/(n-1),y=v=>t+(H-t-b)*(1-(v-o.lo)/(o.hi-o.lo));let g='';
+  for(let i=0;i<=4;i++){const v=o.lo+(o.hi-o.lo)*i/4;g+=`<path d="M${l} ${y(v)}H${W-r}" stroke="#222834"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" font-size="13" fill="#a4adbd">${Math.round(v)}</text>`}
+  o.ticks.forEach(([i,s],j)=>g+=`<text x="${x(i)}" y="${H-5}" font-size="13" fill="#a4adbd" text-anchor="${j==0?'start':j==o.ticks.length-1?'end':'middle'}">${s}</text>`);
+  if(o.ref)g+=`<path d="M${l} ${y(o.ref)}H${W-r}" stroke="#8b95a7" stroke-width="1.5" stroke-dasharray="6 4"/>`;
+  for(const s of o.series){let p='',on=0;s.v.forEach((v,i)=>{if(v==null)return;p+=(on?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);on=1});g+=`<path d="${p}" fill="none" stroke="${s.c}" stroke-width="2" stroke-linejoin="round"/>`}
+  for(const k of o.marks||[]){const X=x(k.i),Y=y(k.v)+(k.up?16:-16),q=k.up?-1:1;g+=`<path d="M${X-7} ${Y-q*6}h14L${X} ${Y+q*7}z" fill="#f3f5f9" stroke="#0e1117" stroke-width="1.5"/>`}
+  if(svg.at!=null)g+=`<path d="M${x(svg.at)} ${t}V${H-b}" stroke="#f3f5f9"/>`;
+  svg.innerHTML=g;svg.pick=e=>{const c=svg.getBoundingClientRect();svg.at=Math.max(0,Math.min(n-1,Math.round((e.clientX-c.left-l)/(W-l-r)*(n-1))))};
+}
+function hover(svg,redraw){for(const t of['pointermove','pointerdown'])svg.addEventListener(t,e=>{svg.pick&&svg.pick(e);redraw()});svg.addEventListener('pointerleave',()=>{svg.at=null;redraw()})}
+
+/* 1 agent */
+const inv=[{v:'Lakeside Office Supply',a:420,po:420},{v:'Elm Street Couriers',a:1180,po:1180},{v:'Brightwell Cleaning',a:2350,po:2350},{v:'Tern Hosting',a:960,po:800},{v:'Lakeside Office Supply',a:420,po:420,dup:1}];
+let said={},shown=inv.length,timer;
+function judge(d,i){
+  if(d.dup)return['Blocked','duplicate of the first invoice'];
+  if(said[i])return said[i]=='y'?['Paid','you approved it']:['Rejected','you turned it down'];
+  if(d.a!=d.po)return['Needs you',`billed ${usd(d.a-d.po)} more than the order`];
+  if(d.a>+$('lim').value)return['Needs you','matches the order, but over your limit'];
+  return['Paid','matches the order, within your limit'];
+}
+function agent(){
+  $('limo').textContent=usd(+$('lim').value);const c={};
+  $('inv').innerHTML=inv.map((d,i)=>{const[s,w]=i<shown?judge(d,i):['Waiting','not read yet'];c[s]=(c[s]||0)+1;return`<li><b>${d.v}</b><span>${usd(d.a)}</span><p><b>${s}:</b> ${w}</p>${s=='Needs you'?`<div class="two"><button type="button" data-i="${i}" data-s="y">Approve</button><button type="button" data-i="${i}" data-s="n">Reject</button></div>`:''}</li>`}).join('');
+  $('sum').textContent=shown<inv.length?'Reading invoices…':['Paid','Needs you','Rejected','Blocked'].filter(s=>c[s]).map(s=>c[s]+' '+(s=='Needs you'?'waiting for you':s.toLowerCase())).join(', ')+'.';
+}
+$('lim').addEventListener('input',agent);press('inv',b=>{said[b.dataset.i]=b.dataset.s;agent()});
+$('run').addEventListener('click',()=>{clearInterval(timer);said={};shown=0;agent();timer=setInterval(()=>{shown++;agent();if(shown>=inv.length)clearInterval(timer)},500)});
+
+/* 2 retrieval */
+const docs=[['Remote work','Employees can work remotely up to three days a week. Managers may approve a fully remote schedule for up to one month at a time.'],['Expenses','Submit expense receipts within 30 days of purchase. Meals while traveling are reimbursed up to $65 a day.'],['Paid time off','Full-time staff earn 18 vacation days a year. Up to five unused vacation days carry over into January.'],['Security','Report a lost laptop or phone to the security desk within one hour. The device is then locked and wiped remotely.'],['Passwords','Passwords must be at least 14 characters and stored in the company password manager. Never share a password by email or chat.'],['Parental leave','New parents receive 16 weeks of paid leave. Leave can be split into two blocks during the first year.'],['Equipment','Laptops are replaced every four years. Request a monitor or keyboard through the IT portal.'],['On-call','On-call engineers must acknowledge an alert within 10 minutes. Each on-call week earns one extra day off.']];
+const stop=new Set('a an the of to in on at for is are be can i my we you do does how many much what when where who and or by it if with up have has get should'.split(' '));
+const stem=w=>w.replace(/(ly|ing|ed|es|s)$/,'').replace(/e$/,'');
+const syn={wfh:'remote',home:'remote',holiday:'vacation',pto:'vacation',stolen:'lost',baby:'parent',maternity:'parent',paternity:'parent',food:'meal',computer:'laptop',claim:'expense',reimburse:'expense'};
+const words=s=>(s.toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!stop.has(w)).map(w=>stem(syn[w]||w));
+const bag=docs.map(d=>new Set(words(d.join(' '))));
+const idf=w=>Math.log(1+docs.length/(1+bag.filter(b=>b.has(w)).length));
+function ask(){
+  const qs=[...new Set(words($('q').value))],tot=qs.reduce((a,w)=>a+idf(w),0)||1;
+  const hit=docs.map((d,i)=>({d,s:qs.reduce((a,w)=>a+(bag[i].has(w)?idf(w):0),0)/tot})).filter(h=>h.s>0).sort((a,b)=>b.s-a.s).slice(0,3);
+  if(!hit.length||hit[0].s<.4)$('ans').textContent=qs.length?'The handbook doesn’t answer that. Try asking about leave, expenses, security or equipment.':'Type a question to search the handbook.';
+  else $('ans').textContent=hit[0].d[1].match(/[^.]+\.(?=\s|$)/g).map(t=>({t:t.trim(),n:words(t).filter(w=>qs.includes(w)).reduce((a,w)=>a+idf(w),0)})).sort((a,b)=>b.n-a.n)[0].t;
+  $('src').innerHTML=hit.map(h=>`<li><b><span>${h.d[0]}</span><span>${Math.round(h.s*100)}% match</span></b><p>${h.d[1].replace(/[A-Za-z0-9]+/g,w=>words(w).some(x=>qs.includes(x))?`<mark>${w}</mark>`:w)}</p></li>`).join('');
+}
+$('chips').innerHTML=['When are expense receipts due?','I lost my laptop','How long is parental leave?','What is the dress code?'].map(t=>`<button type="button">${t}</button>`).join('');
+press('chips',b=>{$('q').value=b.textContent;ask()});$('ask').addEventListener('submit',e=>{e.preventDefault();ask()});
+
+/* 3 live dashboard */
+const N=60,rnd=(a,b)=>a+Math.random()*(b-a);let slow=0,lag=40,paused=false;
+const lat=Array.from({length:N},()=>rnd(165,225)),eps=Array.from({length:N},()=>rnd(1150,1290));
+function live(){
+  const bad=lat.slice(-3).every(v=>v>400);
+  $('state').textContent=paused?'Paused':bad?'⚠ Alert: responses are slow':'✓ Healthy';$('state').style.color=bad&&!paused?'#ff9d84':'';
+  $('kp').innerHTML=kpi([[Math.round(lat[N-1])+' ms','latency, 95th pct.'],[Math.round(eps[N-1]).toLocaleString('en-US'),'events a second'],[Math.round(lag).toLocaleString('en-US'),'messages waiting'],[lat.filter(v=>v>400).length+' s','over the line, last minute']]);
+  plot($('live'),{series:[{v:lat,c:'#4f86ff'}],lo:0,hi:800,ref:400,ticks:[[0,'60 s ago'],[30,'30 s'],[N-1,'now']]});
+  const i=$('live').at;$('liver').textContent=i==null?'Point at the chart to read a value.':`${N-1-i} seconds ago: ${Math.round(lat[i])} ms`;
+}
+setInterval(()=>{if(paused||document.hidden)return;const last=lat[N-1],goal=slow>0?rnd(520,690):rnd(165,225);slow--;lat.push(last+(goal-last)*.55);lat.shift();eps.push(slow>0?rnd(560,700):rnd(1150,1290));eps.shift();lag=slow>0?lag+rnd(420,560):Math.max(rnd(30,60),lag*.6);live()},1000);
+$('spike').addEventListener('click',()=>{slow=12;paused=false;$('pause').textContent='Pause';live()});
+$('pause').addEventListener('click',()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';live()});
+
+/* 4 trading */
+let seed=11;const rand=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const px=[100];for(let i=1;i<300;i++)px.push(px[i-1]*(1+.0006+.0042*Math.sin(i/24)+(rand()-.5)*.03));
+const avg=n=>px.map((_,i)=>i<n-1?null:px.slice(i-n+1,i+1).reduce((a,b)=>a+b)/n);
+function trade(){
+  const f=+$('fast').value,s=+$('slow').value,F=avg(f),S=avg(s),marks=[];$('fasto').textContent=f;$('slowo').textContent=s;
+  let val=1,hold=false,n=0;
+  for(let i=s;i<px.length;i++){if(hold)val*=px[i]/px[i-1];const want=F[i-1]>S[i-1];/* yesterday's signal, traded at today's close */if(want!=hold){hold=want;n++;marks.push({i,v:px[i],up:want})}}
+  const pc=v=>(v>=0?'+':'−')+Math.abs(v*100).toFixed(1)+'%';
+  $('tk').innerHTML=kpi([[pc(val-1),'following signals'],[pc(px[299]/px[s]-1),'simply holding'],[n,'trades'],[hold?'Holding':'In cash','position today']]);
+  plot($('mkt'),{series:[{v:px,c:'#8b95a7'},{v:F,c:'#4f86ff'},{v:S,c:'#e8694a'}],lo:Math.floor(Math.min(...px)/20)*20-20,hi:Math.ceil(Math.max(...px)/20)*20+20,marks,ticks:[[0,'Day 1'],[149,'150'],[299,'300']]});
+  const i=$('mkt').at,z=v=>v==null?'not yet':v.toFixed(1);$('mktr').textContent=i==null?'Point at the chart to read a day.':`Day ${i+1}: price ${z(px[i])}, fast ${z(F[i])}, slow ${z(S[i])}`;
+}
+$('fast').addEventListener('input',trade);$('slow').addEventListener('input',trade);hover($('live'),live);hover($('mkt'),trade);
+
+/* 5 multi-tenant */
+const ten=[{n:'Northpeak Dental',p:'Starter',s:5,u:4},{n:'Juniper Freight',p:'Team',s:25,u:18},{n:'Halden Studios',p:'Enterprise',s:200,u:143}],rol=['Owner','Manager','Member'];let T=1,R=1,tm='';
+const seg=(id,l,on)=>$(id).innerHTML=l.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i==on}">${x}</button>`).join('');
+function saas(){
+  const t=ten[T];seg('ten',ten.map(x=>x.n),T);seg('rol',rol,R);
+  $('seat').textContent=`${t.p} plan: ${t.u} of ${t.s} seats used`;$('seatm').style.width=t.u/t.s*100+'%';
+  $('acl').innerHTML=[['Open shared projects',''],['Invite users',R<2?'':'managers and owners only'],['Change the plan',R<1?'':'owners only'],['Export the audit log',T<2?'Enterprise plan only':R<2?'':'managers and owners only'],['Read another company’s data','never allowed']].map(([a,no])=>`<li><span style="text-align:left">${a}</span><span style="color:${no?'var(--mute)':'var(--ink)'}">${no?'✕ '+no:'✓ allowed'}</span></li>`).join('');
+  $('tenm').textContent=tm;
+}
+press('ten',b=>{T=+b.dataset.i;tm='';saas()});press('rol',b=>{R=+b.dataset.i;tm='';saas()});
+$('invite').addEventListener('click',()=>{const t=ten[T];if(R>1)tm='Blocked: members can’t invite users.';else if(t.u>=t.s)tm=`Blocked: all ${t.s} seats on the ${t.p} plan are taken.`;else{t.u++;tm=`Invite sent. ${t.n} now uses ${t.u} seats.`}saas()});
+
+/* 6 expenses */
+const bud={Travel:[4000,2650],Meals:[900,610],Software:[3000,1920]};
+let exp=[{c:'Meals',a:48,s:'Approved',w:'small claim, approved automatically'},{c:'Travel',a:760,s:'Waiting',w:'manager, then finance',q:['manager','finance']}];
+function spend(){
+  $('buds').innerHTML=Object.entries(bud).map(([k,[m,u]])=>`<div><b>${k}</b><span>${m>=u?usd(m-u)+' left':usd(u-m)+' over'}</span><div class="meter"><i style="width:${Math.min(100,u/m*100)}%"></i></div></div>`).join('');
+  $('exp').innerHTML=exp.slice(0,3).map((x,i)=>`<li><b>${x.c}</b><span>${usd(x.a)}</span><p><b>${x.s}:</b> ${x.w}</p>${x.q?`<div class="two"><button type="button" data-i="${i}">Approve as ${x.q[0]}</button></div>`:''}</li>`).join('');
+}
+$('claim').addEventListener('submit',e=>{e.preventDefault();const c=$('cat').value,a=Math.round(+$('amt').value);if(!(a>0))return;const x={c,a},over=bud[c][1]+a>bud[c][0];
+  if(!$('rcpt').checked&&a>25){x.s='Sent back';x.w='claims over $25 need a receipt'}
+  else if(a<=75&&!over){x.s='Approved';x.w='small claim, approved automatically';bud[c][1]+=a}
+  else{x.q=a>500||over?['manager','finance']:['manager'];x.s='Waiting';x.w=over?'manager, then finance, because it breaks the budget':x.q.join(', then ')}
+  exp.unshift(x);spend()});
+press('exp',b=>{const x=exp[b.dataset.i];x.q.shift();if(x.q.length)x.w=x.q[0];else{delete x.q;x.s='Approved';x.w='all approvals in';bud[x.c][1]+=x.a}spend()});
+
+/* 7 marketplace */
+const shop=[{n:'Walnut desk tray',v:'Oak and Iron',p:48,s:3,q:1},{n:'Linen notebook',v:'Paper Lane',p:16,s:12,q:2},{n:'Brass desk lamp',v:'Lumen House',p:72,s:1,q:0},{n:'Canvas pen roll',v:'Paper Lane',p:24,s:5,q:0}],way=['Paid','Packed','Shipped','Delivered'];let ship=[],st;
+function store(){
+  $('shop').innerHTML=shop.map((x,i)=>`<li><b>${x.n}</b><div class="qty"><button type="button" data-i="${i}" data-d="-1" aria-label="Remove one ${x.n}" ${x.q?'':'disabled'}>−</button><span>${x.q}</span><button type="button" data-i="${i}" data-d="1" aria-label="Add one ${x.n}" ${x.q<x.s?'':'disabled'}>+</button></div><p>${x.v}, ${usd(x.p)}, ${x.s?x.s+' in stock':'sold out'}</p></li>`).join('');
+  const t=shop.reduce((a,x)=>a+x.q*x.p,0);$('tot').textContent='Basket: '+usd(t);$('buy').disabled=!t;
+  $('ship').innerHTML=ship.map(o=>`<li><b>${o.v}</b><span>${way[o.k]}</span><p>Seller gets $${(o.t*.9).toFixed(2)} after a 10% fee</p><div class="meter"><i style="width:${(o.k+1)*25}%"></i></div></li>`).join('');
+}
+press('shop',b=>{shop[b.dataset.i].q+=+b.dataset.d;store()});
+function order(){const by={};shop.forEach(x=>{if(x.q){by[x.v]=(by[x.v]||0)+x.q*x.p;x.s-=x.q;x.q=0}});ship=Object.entries(by).map(([v,t])=>({v,t,k:0}));store();clearInterval(st);let n=0;st=setInterval(()=>{const o=ship[n++%ship.length];if(o.k<3)o.k++;store();if(ship.every(o=>o.k>2))clearInterval(st)},1100)}
+$('buy').addEventListener('click',order);
+
+/* 8 CRM */
+const stg=[['Lead',.1],['Qualified',.35],['Proposal',.6],['Won',1]],next=['send an intro email tomorrow','book a demo within two days','check on the proposal in three days','hand over to onboarding today'];
+const deal0=[['Marlow Hotels',24000,0],['Quill Legal',9000,0],['Aster Labs',41000,1],['Fenwick Foods',18000,1],['Orbit Rentals',32000,2],['Calder Bikes',12000,3]];let deals=deal0.map(d=>[...d]),lastd=4;
+function crm(){
+  $('kan').innerHTML=stg.map(([n,p],s)=>`<div><h4>${n}<span>${p*100}%</span></h4>${deals.map((d,i)=>d[2]==s?`<button type="button" data-i="${i}" ${s==3?'disabled':''}>${d[0]}<span>${usd(d[1])}</span></button>`:'').join('')}</div>`).join('');
+  $('fore').textContent='Forecast: '+usd(deals.reduce((a,d)=>a+d[1]*stg[d[2]][1],0));
+  $('crmm').textContent=`Next for ${deals[lastd][0]}: ${next[deals[lastd][2]]}.`;
+}
+press('kan',b=>{lastd=+b.dataset.i;deals[lastd][2]++;crm()});$('crmr').addEventListener('click',()=>{deals=deal0.map(d=>[...d]);lastd=4;crm()});
+
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('drewtomz@outlook.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address to copy'}setTimeout(()=>$('copy').textContent='Copy email',2200)});
+
+const ids=['q','lim','fast','slow','cat','amt'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({v:ids.map(i=>$(i).value),r:$('rcpt').checked,said,deals,T,R}));
+const start=d=>{d?.v?.forEach((v,i)=>{if($(ids[i]))$(ids[i]).value=v});if(d?.said)said=d.said;if(d?.deals)deals=d.deals;if(d?.r!=null)$('rcpt').checked=d.r;T=d?.T??T;R=d?.R??R;agent();ask();live();trade();saas();spend();store();crm()};
+hot?.ready?hot.ready(start):start(hot?.data);
+const ro=new ResizeObserver(es=>{for(const e of es)({flow,live,mkt:trade})[e.target.id]()});['flow','live','mkt'].forEach(i=>ro.observe($(i)));
+}
+</script>
+</body>
+</html>
